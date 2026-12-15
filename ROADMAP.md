@@ -30,4 +30,4 @@
 
 - 在 Discussions 里说明你的模型/规模/卡点；
 - 开 issue 附最小复现；
-- 邮件 mingtao.li@gmail.com（商业场景请说明部署方式）。
+- 邮件 mingtao@xjtu.edu.cn（商业场景请说明部署方式）。

@@ -62,4 +62,4 @@ XSD 随语言规范以 **MIT** 发布；引擎二进制与运行时是商业软�
 
 - 规范仓：https://github.com/ai4energy/esml-language
 - 反馈：https://github.com/ai4energy/esml/issues/new?template=feedback.md
-- 邮件：mingtao.li@gmail.com
+- 邮件：mingtao@xjtu.edu.cn

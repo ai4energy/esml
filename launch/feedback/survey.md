@@ -6,7 +6,7 @@
 请复制下面的问题，发到：
 
 - GitHub issue：https://github.com/ai4energy/esml/issues/new?template=feedback.md
-- 或邮件：mingtao.li@gmail.com（标题写“反馈”）
+- 或邮件：mingtao@xjtu.edu.cn（标题写“反馈”）
 
 ---
 

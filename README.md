@@ -110,7 +110,7 @@ println(traj.series["m.x"][end])
 - **Python 客户端** [`esml-python`](https://github.com/ai4energy/esml-python)：MIT。
 - **Julia 客户端** [`ESML.jl`](https://github.com/ai4energy/ESML.jl)：MIT。
 - **ESML 引擎**（本仓分发的二进制）：**商业软件，不是 MIT**。学术版非商业用途免费；
-  商业用途需取得商业许可 —— **mingtao.li@gmail.com**。
+  商业用途需取得商业许可 —— **mingtao@xjtu.edu.cn**。
 
 完整条款见 [`LICENSE.md`](LICENSE.md)。
 
@@ -120,7 +120,7 @@ println(traj.series["m.x"][end])
 
 - [提交反馈 issue](https://github.com/ai4energy/esml/issues/new?template=feedback.md)
 - [Discussions](https://github.com/ai4energy/esml/discussions) 提问与交流
-- 邮件 **mingtao.li@gmail.com**
+- 邮件 **mingtao@xjtu.edu.cn**
 
 安装、第一个模型、第一条报错这类「第一英里」问题按 bug 处理。
 

@@ -12,7 +12,7 @@ Copyright (c) 2026 Mingtao Li (云崖箫客) @ Ai4Energy. All rights reserved.
   商业服务。
 - **商业版：** 无规模限制，须另行取得商业许可。商业用途包括但不限于商业
   产品、对外交付、SaaS 托管、嵌入硬件/软件产品、以服务形式提供本引擎能力。
-- 商业许可咨询：`mingtao.li@gmail.com`（Ai4Energy）。
+- 商业许可咨询：`mingtao@xjtu.edu.cn`（Ai4Energy）。
 - 未取得相应许可的使用，不在授权范围内。
 
 ## 2. 客户端绑定 ⇒ MIT

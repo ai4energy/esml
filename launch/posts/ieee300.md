@@ -90,6 +90,6 @@ println(out.unknowns, " ", out.values["b1.net.Vm"])
 - 反馈：https://github.com/ai4energy/esml/issues/new?template=feedback.md
 
 如果你在装、跑第一个模型、看第一条报错时卡住了，请直接开 issue 或邮件
-mingtao.li@gmail.com——这类“第一英里”问题按 bug 处理，24 小时内首响。
+mingtao@xjtu.edu.cn——这类“第一英里”问题按 bug 处理，24 小时内首响。
 
 引擎是商业软件（不是 MIT）：学术/教学/个人非商业用途免费，商业用途需授权。
