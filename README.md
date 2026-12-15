@@ -1,26 +1,25 @@
 # ESML — 能源系统建模语言
 
-面向能源系统的声明式建模语言：模型编译为扁平方程系统，经结构分析与指标约简后
-求解稳态、做时间积分。本仓是 ESML 引擎的**公开主页**：学术版二进制、快速上手、
-授权说明与反馈入口。语言规范在
-[`ai4energy/esml-language`](https://github.com/ai4energy/esml-language)。
+面向能源系统的声明式建模语言（**ESML v2.0** 冻结规范）：模型编译为扁平方程系统，经结构分析、指标约简与多核稀疏求解（自适应并行雅可比、BLT 层级并行、图分解 Schur 补、刚性 `BDF(1..5)`、`Events-R5`）完成稳态、动态、优化与控制计算。本仓是 ESML 引擎的**公开主页**：免费社区版/学术版二进制、快速上手、授权说明与反馈入口。语言规范在 [`ai4energy/esml-language`](https://github.com/ai4energy/esml-language)，开源标准库 **`ESL v2.0`** 在 [`ai4energy/esml-libraries`](https://github.com/ai4energy/esml-libraries)。
 
-## 安装
+## 安装与三级授权上限
 
-从 [最新发布](https://github.com/ai4energy/esml/releases) 下载学术版：
+从 [最新发布](https://github.com/ai4energy/esml/releases) 下载公开版：
 
 ```bash
-tar -xzf esml-academic-*-linux-x86_64.tar.gz
-export PATH="$PWD/esml-academic-1.9.0-linux-x86_64:$PATH"
+tar -xzf esml-*-linux-x86_64.tar.gz
+export PATH="$PWD/esml-linux-x86_64:$PATH"
 esml --version
 ```
 
-包内包含引擎、物性后端（`libesml_mmprops_ffi.so`）与标准模型库 `library/`。
+包内包含引擎、物性后端（`libesml_mmprops_ffi.so`）与开源标准模型库 **`ESL v2.0`**（`00-core/`..`10-multi-energy/`）。
 
-学术版覆盖到 IEEE 300（4,604 未知量），可直接跑包内用例：
+- **免费公开社区版（免申请）**：展平未知量 **`≤ 512`**（非商业，覆盖课程、单元设备与教学算例）；
+- **高校实名学术版（`.edu.cn` 实名年签 `.lic`）**：展平未知量 **`≤ 4,096`**（覆盖研究生课题与科研复现）；
+- **鼎拓商业版（深圳鼎拓智控科技有限公司授权）**：**无规模上限**（20 万+ 未知数多核 `--threads` 并行、常驻 DTIL 会话、`.esmlx`、`ESML Pro` 1,084 件工业库与 `MMProps R6` 专精物性）。
 
 ```bash
-./esml solve library/domains/power/cases/case300.comp.esml -L library --json
+esml solve 01-power-grid/benchmarks/ieee14.esml -L . --json
 ```
 
 ## 结果里有什么
@@ -68,7 +67,7 @@ pip install git+https://github.com/ai4energy/esml-python
 
 ```julia
 using Pkg
-Pkg.add(url = "https://github.com/ai4energy/ESML.jl")
+Pkg.add(url = "https://github.com/ai4energy/esml-julia")
 ```
 
 ```python
